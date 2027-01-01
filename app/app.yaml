@@ -1,0 +1,8 @@
+id: study_cam
+name: StudyCam
+name[zh]: 拍学机
+version: 2.0.0
+icon: icon.png
+author: local
+desc: Xiaoguo Teacher - snap a question, hear a step-by-step lesson by voice
+desc[zh]: 小果老师·拍学机：语音唤醒，拍照自动讲解朗读
