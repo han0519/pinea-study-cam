@@ -1,10 +1,10 @@
-# 小果老师·拍学机 —— 松果派部署包（zlib+base64 自解压，源码见 src/study_cam.py）
+# PineaCAM StudyCam deployment bundle (zlib+base64)
 import base64,zlib
 _S=''
 _S+='eNrEvXl7E0e2OPw3/hTKfS+31bgtJFk2RqaZt7V4YY8NZGaMfv3Ktmwr2JIjySzJcB8TApiwGAIJYQuQsGSSYJYwCWAIz3M/CrFk+698hfcsVd3VWowzmbm/'
 _S+='LHJ3dS2nTp06dc6pU6fsWI+pLc09Kc+dKX9+z/c/P/vKsw8X5u/+On1m6fWr5ctzv06fheeFZ78sPJsuz55deHYKUiozX1DiaUhc/vpLSNGa7Fi3qS3evLv0'
 _S+='8AQUW3xwya1scf7+4vwDrg8zdplaefbO0sPLlS9Ourlke9DwlfLs3YX56YXnM5VPZivTN0QDSVPLFAr5QqB0qITvCVObHMuX8nYhkx4+jClxSClkDmQzBwPv'
-_S+='T45iSgyAevmi/OiCr5D5YCpTLBUx1TK19cVSftKeyA9nxjFlI+Q7fn/x1MnKrZfll7OV66eWHj787eWZpYc/LJ88WzlNAHQArh4+AKh/nT5a+fxR+cE9eFg6'
+_S+='T45iSgyAevmi/OiCr5D5YCpTLBUx1TK19cVSftKeyA9nxjFlI+Q7fn/x1MnKrZfll7OV66eWHj787eWZpYc/L588WzlNAHQArh4+AKh/nT5a+fxR+cE9eFg6'
 _S+='/RgS4WHx1N8Xz5+Ah/KZL/jT4qWbkIgp506UZ5/gw/VHnKdy6XXlyTxWusHUtmdz2fiu7W0tobZYixUOtMXwQ7upTcCHocmJlgMt+aFCSygQxPQ2p0DL3pZI'
 _S+='YENLK5ZqpTIRUxsaz6QLdrGU5q62ypSJLKTtz1Bi2NSgS9Dh8p3HS0/vOv1cevg5fg5hy5Qb34KmtvYvayfWDres7Vm7fW0/pFk2DOGj2cpX15egT89mKg++'
 _S+='KV//dvH6aaCGN9P3MMeHYnDEQFiHTW0c6szk8OWQqaWzdrY4iS8HIed4+nA2R/kO0BBOpgvifcrUCpmhfGFYvJfwnYfbKpracLqUjmYn0qOZ9e9PZkY7B9PF'
